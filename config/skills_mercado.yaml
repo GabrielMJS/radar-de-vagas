@@ -1,0 +1,182 @@
+# Habilidades que o mercado costuma pedir. A rotina conta em quantas vagas do alvo cada uma
+# aparece e compara com o perfil para apontar lacunas. Use "status_manual" para sobrepor a
+# detecção automática quando a resposta não é sim/não (ex.: "Parcial (B1)").
+
+skills:
+- nome: Testes automatizados
+  termos:
+  - pytest
+  - jest
+  - testes unitários
+  - testes unitarios
+  - testes automatizados
+  - TDD
+  - unit tests
+  - unit testing
+  sugestao: Adicione testes (pytest/Jest) a um projeto do GitHub e cite cobertura no currículo.
+- nome: Git
+  termos:
+  - git
+  - github
+  - gitlab
+  sugestao: Deixe Git explícito na lista de habilidades.
+- nome: AWS
+  termos:
+  - aws
+  - amazon web services
+  - lambda
+  - ec2
+  - s3
+  sugestao: Evolua o AWS Cloud Foundations para o AWS Certified Cloud Practitioner e publique um deploy na AWS.
+- nome: Azure
+  termos:
+  - azure
+  sugestao: Faça o AZ-900 (Azure Fundamentals); é curto e muito pedido em vagas corporativas.
+- nome: Google Cloud
+  termos:
+  - gcp
+  - google cloud
+  sugestao: Faça o curso Google Cloud Digital Leader ou publique um projeto no Cloud Run.
+- nome: Kubernetes
+  termos:
+  - kubernetes
+  - k8s
+  sugestao: Suba um dos seus projetos Docker em Kubernetes local (kind/minikube) e documente.
+- nome: Terraform / IaC
+  termos:
+  - terraform
+  - infraestrutura como código
+  - infrastructure as code
+  - iac
+  sugestao: Crie um módulo Terraform simples para a infraestrutura de um projeto.
+- nome: Django
+  termos:
+  - django
+  sugestao: Faça um CRUD com Django REST Framework; é o framework Python mais pedido depois do FastAPI.
+- nome: NestJS / Express
+  termos:
+  - nestjs
+  - nest js
+  - express
+  - express js
+  sugestao: Crie uma API em NestJS para mostrar backend também em Node.js.
+- nome: Next.js
+  termos:
+  - next js
+  - nextjs
+  sugestao: Migre o front de um projeto React para Next.js.
+- nome: Vue.js
+  termos:
+  - vue
+  - vue js
+  sugestao: 'Opcional: só vale se muitas vagas do seu alvo pedirem.'
+- nome: Java / Spring
+  termos:
+  - java
+  - spring
+  - spring boot
+  sugestao: Considere só se o volume de vagas justificar.
+- nome: C# / .NET
+  termos:
+  - .net
+  - dotnet
+  - asp.net
+  - c sharp
+  sugestao: Considere só se o volume de vagas justificar.
+- nome: Redis
+  termos:
+  - redis
+  sugestao: Adicione cache com Redis a uma API FastAPI existente.
+- nome: Mensageria (Kafka/RabbitMQ)
+  termos:
+  - kafka
+  - rabbitmq
+  - mensageria
+  - filas
+  - sqs
+  sugestao: 'Implemente uma fila com RabbitMQ num projeto (ex.: processamento assíncrono).'
+- nome: GraphQL
+  termos:
+  - graphql
+  sugestao: Exponha um endpoint GraphQL (Strawberry) num projeto FastAPI.
+- nome: MySQL
+  termos:
+  - mysql
+  sugestao: Cite MySQL se já usou; a transição do PostgreSQL é direta.
+- nome: SQL Server
+  termos:
+  - sql server
+  sugestao: Cite SQL Server se já usou em algum ambiente corporativo.
+- nome: MongoDB
+  termos:
+  - mongodb
+  - mongo
+  sugestao: Mostre MongoDB num projeto público.
+- nome: Microsserviços
+  termos:
+  - microsserviços
+  - microsservicos
+  - microservices
+  - microserviços
+  sugestao: Descreva um sistema dividido em serviços e por que você dividiu.
+- nome: Clean Code / SOLID / Design Patterns
+  termos:
+  - solid
+  - clean code
+  - clean architecture
+  - design patterns
+  - arquitetura limpa
+  sugestao: Cite SOLID/Clean Architecture explicitamente e aplique num projeto do GitHub.
+- nome: Metodologias ágeis
+  termos:
+  - scrum
+  - kanban
+  - metodologias ágeis
+  - metodologias ageis
+  - agile
+  - ágil
+  sugestao: Cite o método usado pelo time e o seu papel nele.
+- nome: Power BI
+  termos:
+  - power bi
+  sugestao: Publique um painel com dados abertos.
+- nome: ETL / Pipelines de dados
+  termos:
+  - etl
+  - airflow
+  - pipeline de dados
+  - data pipeline
+  sugestao: Descreva rotinas de ingestão de dados como pipelines ETL.
+- nome: Pandas / análise de dados
+  termos:
+  - pandas
+  - numpy
+  sugestao: Cite Pandas se usa nas automações Python.
+- nome: IA generativa / LLM
+  termos:
+  - llm
+  - ia generativa
+  - openai
+  - langchain
+  - rag
+  - genai
+  - generative ai
+  - agentes de ia
+  sugestao: Publique um projeto próprio com LLM ou RAG.
+- nome: Inglês avançado/fluente
+  termos:
+  - inglês avançado
+  - ingles avancado
+  - inglês fluente
+  - ingles fluente
+  - advanced english
+  - fluent english
+  - fluência em inglês
+  sugestao: Invista em conversação para abrir vagas internacionais.
+- nome: Superior completo
+  termos:
+  - superior completo
+  - graduação completa
+  - graduacao completa
+  - ensino superior completo
+  sugestao: Informe a data prevista de conclusão no currículo.

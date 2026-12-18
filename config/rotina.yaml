@@ -1,0 +1,34 @@
+nome_rotina: "Radar de Vagas"
+
+score_minimo: 55           # a partir daqui: "Pronta para envio"
+score_revisao_manual: 45   # perto do corte: "Revisar manualmente"
+
+meta:
+  analisar: 150   # vagas novas analisadas por execução
+  selecionar: 10  # vagas com score >= score_minimo por execução
+
+dias_max_publicacao: 15  # vagas mais antigas que isso são descartadas
+horas_prioridade: 72     # vagas mais novas que isso ganham o aviso "(prioridade)"
+
+# Estado (por extenso) para vagas presenciais/híbridas na Gupy. Vazio = só remotas.
+estado: "São Paulo"
+
+# Currículo por categoria de vaga; sem o arquivo da categoria, usa o "padrao".
+curriculos:
+  padrao: "curriculo/curriculo.pdf"
+
+# Cota gratuita da SerpApi: 3 buscas por dia ficam em cerca de 90 por mês.
+buscas_google_por_execucao: 3
+
+turnos:
+  diario:
+    horario: "09:00"
+    foco: "Júnior e Pleno"
+    termos:
+      - Desenvolvedor Python
+      - Desenvolvedor Backend
+      - Desenvolvedor Full Stack
+      - Engenheiro de Software
+      - Analista Desenvolvedor
+    # Opções: gupy, ats, programathor, rss e google_jobs (exige SERPAPI_API_KEY no .env)
+    fontes: [gupy, ats, programathor, rss]

@@ -1,0 +1,6 @@
+# Checklist manual. Copie para profile/melhorias_curriculo.yaml e atualize o status.
+acoes:
+  - prioridade: Alta
+    acao: "Publicar um projeto com testes e CI"
+    detalhe: "Mostra qualidade de código, não só a lista de tecnologias."
+    status: pendente

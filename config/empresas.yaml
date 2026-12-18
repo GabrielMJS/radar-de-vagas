@@ -1,0 +1,5 @@
+# Empresas com página de vagas pública (API oficial, sem login). O nome é o "slug" da URL da página.
+# Para adicionar: abra a página de vagas da empresa e veja se é greenhouse, lever ou ashby.
+greenhouse: [quintoandar, vtex, ebanx, stone, c6bank, gympass, clara, wizeline, gitlab, grafanalabs, elastic, sezzle]
+lever: [toptal, kavak]
+ashby: [nubank, supabase, posthog, docker, sentry, zapier]

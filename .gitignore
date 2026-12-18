@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+output/
+curriculo/
+storage/*.db
+# Dados pessoais: só os arquivos .exemplo.yaml vão para o Git
+profile/*
+!profile/*.exemplo.yaml

@@ -1,0 +1,160 @@
+# Perfil fictício. Copie para profile/perfil.yaml (ignorado pelo Git) e preencha com os seus dados.
+# O matching ignora acentos, hífens e pontuação; variantes só são necessárias quando a grafia muda.
+#
+# - cargos_prioritarios: tier1 pontua mais que tier2, que pontua mais que tier3
+# - linguagens: vaga que exige outra linguagem é descartada, a menos que aceite uma destas
+# - modalidade: remoto vale em qualquer lugar; presencial/híbrido só em locais_aceitos
+
+candidato:
+  nome: Alex Exemplo
+  contato: alex@example.com
+  apresentacao: Sou pessoa desenvolvedora backend, com foco em Python e APIs.
+  techs_destaque:
+  - Python
+  - FastAPI
+  - Django
+  - React
+  - TypeScript
+  - PostgreSQL
+  - Docker
+  - AWS
+  - SQL
+  experiencia:
+    desenvolvimento: No meu último projeto, desenvolvi uma API REST em FastAPI com testes automatizados e deploy
+      em contêineres.
+    aplicacoes_dados: No meu último projeto, automatizei com Python a coleta e a consolidação de dados de várias
+      fontes.
+    infraestrutura: No meu último projeto, mantive servidores Linux e automatizei rotinas de monitoramento com Python.
+linguagens:
+  principal: Python
+  dominadas:
+  - TypeScript
+  - JavaScript
+  - Node.js
+  - React
+  - Django
+  - FastAPI
+ingles_avancado: false
+descartar_suporte: true
+cargos_prioritarios:
+  tier1:
+  - Desenvolvedor Backend
+  - Desenvolvedor Back End
+  - Backend Developer
+  - Desenvolvedor Python
+  - Python Developer
+  - Desenvolvedor Full Stack
+  - Desenvolvedor Fullstack
+  - Full Stack Developer
+  - Engenheiro de Software
+  - Software Engineer
+  tier2:
+  - Desenvolvedor Web
+  - Analista Desenvolvedor
+  - Analista de Sistemas
+  - Analista de Automação
+  - Analista de Dados
+  tier3:
+  - Analista de Infraestrutura
+stack:
+  backend:
+  - Python
+  - FastAPI
+  - Django
+  - API REST
+  - REST API
+  frontend:
+  - React
+  - TypeScript
+  - JavaScript
+  infra:
+  - Docker
+  - Linux
+  - CI/CD
+  - AWS
+  dados:
+  - SQL
+  - PostgreSQL
+  - Pandas
+  qualidade:
+  - pytest
+  - Git
+  - Testes automatizados
+termos_nivel_desejado:
+- trainee
+- júnior
+- junior
+- jr
+- entry level
+- pleno
+- pl
+- mid level
+termos_nivel_indesejado:
+- estágio
+- estagiário
+- estagiária
+- estagio
+- internship
+- intern
+- jovem aprendiz
+- aprendiz
+modalidade:
+  termos_remoto:
+  - remoto
+  - remote
+  - home office
+  - 100% remoto
+  - trabalho remoto
+  - work from home
+  - anywhere
+  - qualquer lugar
+  locais_aceitos:
+  - São Paulo
+  - SP
+  locais_genericos:
+  - Brasil
+  - Brazil
+stack_fora_do_perfil:
+- Java
+- PHP
+- Laravel
+- C#
+- .NET
+- dotnet
+- Vue
+- Vue.js
+- Golang
+- Ruby
+- Kotlin
+- Swift
+- Flutter
+- Salesforce
+- SAP ABAP
+termos_senioridade_descricao:
+- 5 anos
+- 6 anos
+- 7 anos
+- 8 anos
+- 10 anos
+- 5 years
+- 6 years
+- 7 years
+- 8 years
+- 10 years
+termos_senioridade_excessiva:
+- sênior
+- senior
+- sr
+- especialista
+- staff engineer
+- principal engineer
+- principal
+- staff
+- lead
+- tech lead
+- líder técnico
+- head
+- arquiteto
+- architect
+- coordenador
+- gerente

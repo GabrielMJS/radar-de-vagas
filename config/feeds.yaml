@@ -1,0 +1,6 @@
+# Fontes RSS de vagas. Adicione novos feeds livremente (empresas, portais, ATS que exponham RSS).
+feeds:
+  - url: "https://weworkremotely.com/categories/remote-programming-jobs.rss"
+    fonte: "We Work Remotely"
+  - url: "https://remoteok.com/remote-dev-jobs.rss"
+    fonte: "RemoteOK"
